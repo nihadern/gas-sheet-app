@@ -1,0 +1,7 @@
+# Playwright (installed on demand by scripts/e2e.sh; reuses the cached browser)
+node_modules/
+package-lock.json
+package.json
+
+# Dedicated e2e browser profile lives in ~/.config — never here — but guard anyway
+.e2e-profile/
